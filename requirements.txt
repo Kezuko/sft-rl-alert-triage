@@ -1,0 +1,7 @@
+# Versions tested in this project's smoke test (Dec 2026). Colab already provides torch.
+trl==1.19.0
+transformers==5.26.0
+peft==0.22.0
+datasets
+accelerate
+pytest
